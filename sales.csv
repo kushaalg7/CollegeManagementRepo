@@ -1,0 +1,11 @@
+Product,Category,Region,Units,Price
+Laptop,Electronics,North,12,55000
+Phone,Electronics,South,30,18000
+Tablet,Electronics,East,15,22000
+Notebook,Stationery,North,200,60
+Pen Pack,Stationery,West,350,40
+Backpack,Accessories,South,40,900
+Headphones,Accessories,East,55,1500
+Lab Coat,Apparel,West,60,450
+ID Holder,Accessories,North,120,150
+Calculator,Stationery,South,80,700
